@@ -1,7 +1,9 @@
-.env
+
 __pycache__/
-*.pyc
-data/*.db
-uploads/
+*.py[cod]
 .venv/
 venv/
+.env
+*.db
+.streamlit/secrets.toml
+.DS_Store
