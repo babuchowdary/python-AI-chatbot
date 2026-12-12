@@ -1,0 +1,9 @@
+```text
+streamlit
+openai
+python-dotenv
+PyPDF2
+Pillow
+pytesseract
+deep-translator
+```
